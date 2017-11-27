@@ -1,6 +1,6 @@
 Welcome to the NeuralNetworkFun wiki!
 
-Comming Soon:
+Coming Soon:
 * Multithreading
 * Mutating Activation Functions
 * Different error functions
